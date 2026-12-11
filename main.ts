@@ -1,4 +1,6 @@
 // An honest one-line restart-required popup.
+// The joke is timing: 47 days of patience and 12 snoozes, then it
+// picks the worst possible moment — a 2 a.m. deadline — to insist.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
