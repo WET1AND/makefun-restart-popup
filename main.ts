@@ -12,6 +12,7 @@ const line =
   "Restart required: this update fixes the bug where I restart mid-presentation — sorry, installing that fix requires a restart. Mid-presentation.";
 if (line.length > LIMIT) throw new Error("entry too long: " + line.length);
 
+// Write the single line exactly as the popup would show it.
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
 console.log(line.length, line);
